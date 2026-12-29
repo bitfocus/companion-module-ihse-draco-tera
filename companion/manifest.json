@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "ihse-draco-tera",
+	"name": "ihse-draco-tera",
+	"shortname": "ihse-draco-tera",
+	"description": "Switches IHSE Draco tera KVM matrixes",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-ihse-draco-tera.git",
+	"bugs": "https://github.com/bitfocus/companion-module-ihse-draco-tera/issues",
+	"maintainers": [
+		{
+			"name": "Steve Tinsley"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["draco-tera"],
+	"manufacturer": "IHSE",
+	"products": ["Draco tera"],
+	"keywords": ["KVM", "Matrix"]
+}
